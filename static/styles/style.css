@@ -1,0 +1,75 @@
+.logo {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    justify-content: space-between;
+}
+
+.logo>ol {
+    display: flex;
+    list-style-type: none;
+    align-items: center;
+}
+
+.logo>ol>li>a {
+    display: block;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 0.5rem 1rem;
+    color: #000000;
+    border: solid;
+    border-width: 1px;
+    border-radius: 20px;
+}
+
+.trafaret {
+    position: relative;
+    width: 100%;
+    height: 700px;
+    display: flex;
+    align-items: center;
+}
+
+.trafaret>img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+svg {
+    pointer-events: none;
+}
+
+svg path {
+    pointer-events: all;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+path[data-continent="north-america"]:hover {
+    fill: #879fff;
+}
+
+path[data-continent="south-america"]:hover {
+    fill: #efff87;
+}
+
+path[data-continent="europe"]:hover {
+    fill: #87fff7;
+}
+
+path[data-continent="africa"]:hover {
+    fill: #faacac;
+}
+
+path[data-continent="asia"]:hover {
+    fill: #ff92db;
+}
+
+path[data-continent="australia"]:hover {
+    fill: #87bdff;
+}
+
